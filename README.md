@@ -1,1 +1,9 @@
-# password-hash\n\nPassword hashing with bcrypt-like rounds, salt generation, and verification\n\n## Usage\n\n```bash\npython3 password_hash.py --help\n```\n\n## Features\n\n- Zero dependencies (Python 3.8+ stdlib only)\n- Single file implementation\n
+# password-hasher
+
+Password hashing with salt and PBKDF2. Single-file Python CLI, zero dependencies.
+
+## Usage
+
+```bash
+python3 password_hash.py
+```
